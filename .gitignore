@@ -1,0 +1,17 @@
+# 수집 데이터·로그 (스크립트로 다시 생성 가능)
+data/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 파이프라인과 무관한 파일
+photos/
+cloud-path-shooter.html
+
+# 로컬 설정
+.claude/
+.env

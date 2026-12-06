@@ -1,0 +1,23 @@
+MLB 승패 예측 - 2026-07-19
+(Elo 레이팅 + 선발투수 최근 롤링 스탯(ERA/WHIP/K9) + 휴식일 차이 기반 lean 로지스틱 회귀 모델)
+
+원정팀                 홈팀                     원정 선발              홈 선발              홈 승률   예측
+New York Mets          Philadelphia Phillies    Nolan McLean          Alan Rangel          59.3%   home
+San Francisco Giants   Seattle Mariners         Robbie Ray            Logan Gilbert        59.3%   home
+Minnesota Twins        Chicago Cubs             Zebby Matthews        Shota Imanaga        59.1%   home
+Miami Marlins          Milwaukee Brewers        Eury Perez            Robert Gasser        58.6%   home
+Chicago White Sox      Toronto Blue Jays        Sean Burke            Trey Yesavage        57.5%   home
+Pittsburgh Pirates     Cleveland Guardians      Paul Skenes           Joey Cantillo        56.8%   home
+Tampa Bay Rays         Boston Red Sox           Shane McClanahan      Sonny Gray           54.6%   home
+Baltimore Orioles      Houston Astros           Brandon Young         Hunter Brown         54.2%   home
+St. Louis Cardinals    Arizona Diamondbacks     Andre Pallante        Eduardo Rodriguez    53.6%   home
+Texas Rangers          Atlanta Braves           Nathan Eovaldi        Grant Holmes         52.5%   home
+Los Angeles Dodgers    New York Yankees (1차전)  Yoshinobu Yamamoto    Cam Schlittler       51.4%   home
+Los Angeles Dodgers    New York Yankees (2차전)  미정                  미정                 50.1%   home
+Washington Nationals   Athletics                Foster Griffin        Jacob Lopez          48.4%   away
+San Diego Padres       Kansas City Royals       German Marquez        Noah Cameron         47.5%   away
+Detroit Tigers         Los Angeles Angels       Casey Mize            Ryan Johnson         45.8%   away
+Cincinnati Reds        Colorado Rockies         Hunter Greene         Ryan Feltner         39.5%   away
+
+가장 확실한 픽: Phillies, Mariners, Cubs (약 59%)
+가장 불확실한 경기: Dodgers vs Yankees 2차전 (50.1%, 사실상 동전던지기)
