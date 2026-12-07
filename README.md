@@ -70,3 +70,15 @@ python fetch_probable_pitchers.py
 |---|---|
 | season / pitcher_id / pitcher_name / team_id / team_name | 투수 식별 |
 | era / whip / wins / losses / strikeOuts / inningsPitched 등 | 시즌 투구 스탯 |
+
+## 대시보드 (로컬)
+
+예측 결과, 적중 기록, 모델 보정, 팀 Elo를 브라우저에서 볼 수 있습니다.
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+브라우저에서 http://localhost:8501 이 열립니다. `data/processed`의 parquet 파일을 읽기만 하며, 파이프라인이 파일을 갱신하면 1분 안에 화면에 반영됩니다.
+접속은 이 PC에서만 가능합니다(`.streamlit/config.toml`).

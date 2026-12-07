@@ -1,0 +1,10 @@
+[server]
+# 이 PC에서만 접속 (같은 와이파이·외부에서는 접속 불가)
+address = "localhost"
+port = 8501
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
